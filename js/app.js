@@ -15,12 +15,14 @@
     const slotsNum = document.getElementById("slotsNum");
     const slotsTotal = document.getElementById("slotsTotal");
     const stickySlots = document.getElementById("stickySlots");
+    const paySlotsRemaining = document.getElementById("paySlotsRemaining");
     const slotsBar = document.getElementById("slotsBar");
     const slotsProgress = document.getElementById("slotsProgress");
 
     if (slotsNum) slotsNum.textContent = remaining;
     if (slotsTotal) slotsTotal.textContent = total;
     if (stickySlots) stickySlots.textContent = remaining;
+    if (paySlotsRemaining) paySlotsRemaining.textContent = remaining;
     if (slotsBar) slotsBar.style.width = pct + "%";
     if (slotsProgress) {
       slotsProgress.setAttribute("aria-valuemax", String(total));
