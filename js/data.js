@@ -3,7 +3,7 @@
  */
 window.COURSE_DATA = {
   cohort: 3,
-  slotsRemaining: 7,
+  slotsRemaining: 2,
   slotsTotal: 34,
   countdownDaysMax: 3,
   deadlineISO: "2026-12-04T23:59:59+01:00", // WAT (UTC+1)
